@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "torch": "2.7.1+cu126",
+  "torchvision": "0.22.1+cu126",
+  "torch_cuda": "12.6",
+  "cuda_available": true,
+  "cudnn": 90501,
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_total_bytes": 16709255168,
+  "numpy": "2.2.6",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1",
+  "matplotlib": "3.11.2"
+}

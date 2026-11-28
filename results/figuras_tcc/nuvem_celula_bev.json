@@ -1,0 +1,55 @@
+{
+  "figura": "nuvem_celula_bev.pdf",
+  "data": "2026-11-23",
+  "captura": "/mnt/c/ot128/sessions/20261014_182117Z_pessoas_andando/ot128/ot128.pcap",
+  "voltas": 1,
+  "retornos": 159803,
+  "altura_sensor_m": 1.049,
+  "retornos_na_vista_lateral": 129222,
+  "celula_matriz": [
+    406,
+    77
+  ],
+  "centro_xy_m": [
+    2.62,
+    -0.9000000000000004
+  ],
+  "bytes": [
+    7,
+    7,
+    10,
+    15
+  ],
+  "retornos_na_celula": 4,
+  "valor": 0.0274505615234375,
+  "vizinhanca_3x3": [
+    [
+      0.023529052734375,
+      0.0117645263671875,
+      0.04315185546875
+    ],
+    [
+      0.039215087890625,
+      0.0274505615234375,
+      0.023529052734375
+    ],
+    [
+      0.023529052734375,
+      0.0,
+      0.0196075439453125
+    ]
+  ],
+  "escala_vista_de_cima": {
+    "tipo": "cinza linear, de cinza-claro (0) a preto",
+    "maximo": 0.20000000298023224,
+    "maximo_regra": "percentil 99 das células com retorno na janela, arredondado a 0,05",
+    "sem_retorno": "branco"
+  },
+  "quadro_bancada": "results/lanes/bancada_teste_seco_pessoas/resumo.json",
+  "procedencia": {
+    "commit": "5971a96",
+    "arvore_suja": true,
+    "diff_sha256": "443bfc708df5773e76c2c477008bd71ff6811676349a276aef6fde95bf3b255e",
+    "codigo_sha256": "cc762bcf70068676159a9deab4478800a3d847da7b8b2f764656d876060d19f0"
+  }
+}

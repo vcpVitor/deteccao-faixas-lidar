@@ -1,0 +1,32 @@
+{
+  "figura": "perfil_refletividade.pdf",
+  "data": "2026-11-28",
+  "trajeto": "Veh01_20230208_105703_001",
+  "quadro": 20,
+  "conjunto": "validation",
+  "banda_m": [
+    6.0,
+    8.0
+  ],
+  "celulas_com_retorno": 3267,
+  "celulas_pintura": 71,
+  "mediana": 0.2509765625,
+  "mad": 0.0391845703125,
+  "k_mad": 2.0,
+  "limiar_robusto": 0.367166650390625,
+  "piso": 0.45,
+  "limiar_final": 0.45,
+  "pintura_acima": 45,
+  "fundo_acima": 330,
+  "fundo_acima_alem_3_5m": 320,
+  "fontes_sha256": {
+    "data/public/pandar128/validation/Veh01_20230208_105703_001/Veh01_20230208_105703_001_segmentation_inputs/Veh01_20230208_105703_001_20.npy": "df4c7ce523a6229f5d5da27b4219cc8103b1f05a8fcba799260552c9ed3f85bf",
+    "data/public/pandar128/validation/Veh01_20230208_105703_001/Veh01_20230208_105703_001_segmentation_targets/Veh01_20230208_105703_001_20.npy": "60aefe115d2a20d10d6d68a065f8d6a7e86d99cd9ab690540339a3309b15482f"
+  },
+  "procedencia": {
+    "commit": "b56914e",
+    "arvore_suja": true,
+    "diff_sha256": "e3532d10b57b242310f89825df962781b12b0c66b5f1ccef48cc4674d106e057",
+    "codigo_sha256": "6867cd0271e86c5c81e13f2aa7d30c7b9440384c806f7bbcc4b4f0b58c012ac0"
+  }
+}

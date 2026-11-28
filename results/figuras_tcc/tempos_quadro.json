@@ -1,0 +1,39 @@
+{
+  "figura": "tempos_quadro.pdf",
+  "data": "2026-10-27",
+  "origem": "results/lanes/estudo1_final/*/frames.csv (t_mask_ms + t_fit_ms)",
+  "marcas": "traço maior = mediana; traço menor = percentil 95",
+  "metodos": {
+    "rede": {
+      "quadros": 363,
+      "mediana_ms": 55.3,
+      "p95_ms": 63.2,
+      "maximo_ms": 903.7,
+      "acima_do_limite": 1
+    },
+    "classico_razao": {
+      "quadros": 363,
+      "mediana_ms": 67.4,
+      "p95_ms": 92.41999999999999,
+      "maximo_ms": 113.19999999999999,
+      "acima_do_limite": 9
+    },
+    "classico_absoluto": {
+      "quadros": 363,
+      "mediana_ms": 56.0,
+      "p95_ms": 70.57,
+      "maximo_ms": 86.1,
+      "acima_do_limite": 0
+    }
+  },
+  "procedencia": {
+    "commit": "8e28cf3",
+    "arvore_suja": true,
+    "diff_sha256": "",
+    "nao_rastreados": [
+      "scripts/tcc_figuras.py",
+      "scripts/tcc_resumo.py"
+    ],
+    "codigo_sha256": "90051a13503dca07d1f5989bf3476b527897780ab10c56e2aeb65d32af38f6a6"
+  }
+}

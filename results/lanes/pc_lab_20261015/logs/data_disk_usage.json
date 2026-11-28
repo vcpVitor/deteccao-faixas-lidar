@@ -1,0 +1,9 @@
+{
+  "dataset_bytes": 18662172581,
+  "shape": [
+    768,
+    1024
+  ],
+  "input_dtype": "float32",
+  "target_dtype": "uint8"
+}

@@ -1,0 +1,32 @@
+{
+ "data": "2026-10-20",
+ "conjunto": "validação (6 trajetos, 365 quadros), nunca o teste",
+ "criterio_declarado_antes": "maior IAM-F1; se a diferença < 0,01, desempata o sucesso conjunto a 10 m (sem extensão)",
+ "resultados": {
+  "razao": {
+   "iam_f1": 0.5112,
+   "sucesso_conjunto_10m": 0.3282674772036474
+  },
+  "absoluto": {
+   "iam_f1": 0.5351,
+   "sucesso_conjunto_10m": 0.24012158054711247
+  }
+ },
+ "escolha_principal": "absoluto",
+ "variante_secundaria": "razao",
+ "configs": {
+  "absoluto": {
+   "k_mad": 2.0,
+   "t_min": 0.45,
+   "c_min": 0.2,
+   "ratio_min": 0.0
+  },
+  "razao": {
+   "k_mad": 1.5,
+   "t_min": 0.05,
+   "c_min": 0.0,
+   "ratio_min": 1.4
+  }
+ },
+ "observacao": "a escolha anterior (razão, 15/10) tinha usado o teste; esta a substitui. A rede usa a época 8, escolhida pela validação no treino."
+}

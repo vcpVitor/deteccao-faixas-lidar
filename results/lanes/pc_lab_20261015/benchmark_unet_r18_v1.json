@@ -1,0 +1,12 @@
+{
+  "checkpoint_epoch": 8,
+  "shape": [
+    768,
+    1024
+  ],
+  "runs": 50,
+  "ms_p50": 7.361877476796508,
+  "ms_p95": 8.111541287507862,
+  "peak_mem_mb": 486.20458984375,
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER"
+}

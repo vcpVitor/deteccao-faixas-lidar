@@ -1,0 +1,23 @@
+{
+  "figura": "suporte_cad.pdf",
+  "data": "2026-11-14",
+  "origem": "modelo CAD 'Lidar no bagageiro v45' (laboratório), malha de data/cad/montagem_bagageiro_v45/",
+  "malha_sha256": "f32fc803f8bd280598ad9ea632cfb7c0b7ca1b00e8fcbd1619cfd92a90bd3be7",
+  "triangulos_desenhados": 230986,
+  "excluido": "ZED 2i e base (outro projeto)",
+  "origem_ot128_mm": 685.0,
+  "feixes_graus": [
+    -25.016,
+    15.0
+  ],
+  "medidas": "results/hardware/montagem_bagageiro_20261105/medidas.json",
+  "procedencia": {
+    "commit": "8fc36d2",
+    "arvore_suja": true,
+    "diff_sha256": "",
+    "nao_rastreados": [
+      "scripts/tcc_figura_suporte.py"
+    ],
+    "codigo_sha256": "419fe23b1f625646c73a1b3c40e4f2ba3c7cc5cf5eeb4e66d24d24e1b31ccdc9"
+  }
+}

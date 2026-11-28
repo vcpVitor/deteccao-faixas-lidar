@@ -1,0 +1,176 @@
+{
+ "date": "2026-10-23",
+ "dir": "results/lanes/estudo1_final",
+ "limite_ms": 100.0,
+ "nota": "tempo = máscara + etapa geométrica; sem decodificação, alinhamento ao chão e montagem da BEV",
+ "procedencia": {
+  "commit": "f45d558",
+  "arvore_suja": true,
+  "diff_sha256": "eed9dd804f0c960c95d9c575762a53ac6b79adb0b8b28244d3dc87ace43fc889",
+  "nao_rastreados": [
+   "scripts/lane_frames_summary.py"
+  ],
+  "codigo_sha256": "d15a1eed772c99caaef8035826e9d0d7cbafebb612d3683bc1d53928e3b4f9e9"
+ },
+ "execucoes": {
+  "classico_absoluto": {
+   "quadros": 363,
+   "tempo_ms": {
+    "mediana": 56.0,
+    "p95": 70.57,
+    "maximo": 86.1,
+    "acima_de_100ms": 0,
+    "quadro_do_maximo": {
+     "ordem": 102,
+     "trace": "Veh01_20230208_105703_012",
+     "k": 840,
+     "t_mask_ms": 45.7
+    }
+   },
+   "por_trajeto": {
+    "Veh01_20230208_105703_008": {
+     "quadros": 60,
+     "cell_tp": 33067,
+     "cell_fp": 24573,
+     "cell_fn": 19629
+    },
+    "Veh01_20230208_105703_012": {
+     "quadros": 61,
+     "cell_tp": 31105,
+     "cell_fp": 59423,
+     "cell_fn": 5152
+    },
+    "Veh01_20230208_105703_016": {
+     "quadros": 60,
+     "cell_tp": 53879,
+     "cell_fp": 43029,
+     "cell_fn": 9148
+    },
+    "Veh01_20230307_160641_111": {
+     "quadros": 61,
+     "cell_tp": 38497,
+     "cell_fp": 24624,
+     "cell_fn": 16298
+    },
+    "Veh01_20231019_114352_021": {
+     "quadros": 61,
+     "cell_tp": 0,
+     "cell_fp": 2312,
+     "cell_fn": 56343
+    },
+    "Veh01_20231110_131951_005": {
+     "quadros": 60,
+     "cell_tp": 22203,
+     "cell_fp": 34900,
+     "cell_fn": 15919
+    }
+   }
+  },
+  "classico_razao": {
+   "quadros": 363,
+   "tempo_ms": {
+    "mediana": 67.4,
+    "p95": 92.41999999999999,
+    "maximo": 113.19999999999999,
+    "acima_de_100ms": 9,
+    "quadro_do_maximo": {
+     "ordem": 142,
+     "trace": "Veh01_20230208_105703_016",
+     "k": 440,
+     "t_mask_ms": 31.9
+    }
+   },
+   "por_trajeto": {
+    "Veh01_20230208_105703_008": {
+     "quadros": 60,
+     "cell_tp": 40293,
+     "cell_fp": 60507,
+     "cell_fn": 12403
+    },
+    "Veh01_20230208_105703_012": {
+     "quadros": 61,
+     "cell_tp": 32540,
+     "cell_fp": 132085,
+     "cell_fn": 3717
+    },
+    "Veh01_20230208_105703_016": {
+     "quadros": 60,
+     "cell_tp": 55601,
+     "cell_fp": 111505,
+     "cell_fn": 7426
+    },
+    "Veh01_20230307_160641_111": {
+     "quadros": 61,
+     "cell_tp": 43978,
+     "cell_fp": 49647,
+     "cell_fn": 10817
+    },
+    "Veh01_20231019_114352_021": {
+     "quadros": 61,
+     "cell_tp": 29083,
+     "cell_fp": 77381,
+     "cell_fn": 27260
+    },
+    "Veh01_20231110_131951_005": {
+     "quadros": 60,
+     "cell_tp": 25222,
+     "cell_fp": 70066,
+     "cell_fn": 12900
+    }
+   }
+  },
+  "rede": {
+   "quadros": 363,
+   "tempo_ms": {
+    "mediana": 55.3,
+    "p95": 63.2,
+    "maximo": 903.7,
+    "acima_de_100ms": 1,
+    "quadro_do_maximo": {
+     "ordem": 0,
+     "trace": "Veh01_20230208_105703_008",
+     "k": 20,
+     "t_mask_ms": 886.7
+    }
+   },
+   "por_trajeto": {
+    "Veh01_20230208_105703_008": {
+     "quadros": 60,
+     "cell_tp": 45207,
+     "cell_fp": 6960,
+     "cell_fn": 7489
+    },
+    "Veh01_20230208_105703_012": {
+     "quadros": 61,
+     "cell_tp": 33085,
+     "cell_fp": 17231,
+     "cell_fn": 3172
+    },
+    "Veh01_20230208_105703_016": {
+     "quadros": 60,
+     "cell_tp": 48711,
+     "cell_fp": 1959,
+     "cell_fn": 14316
+    },
+    "Veh01_20230307_160641_111": {
+     "quadros": 61,
+     "cell_tp": 48870,
+     "cell_fp": 9651,
+     "cell_fn": 5925
+    },
+    "Veh01_20231019_114352_021": {
+     "quadros": 61,
+     "cell_tp": 37526,
+     "cell_fp": 5543,
+     "cell_fn": 18817
+    },
+    "Veh01_20231110_131951_005": {
+     "quadros": 60,
+     "cell_tp": 29534,
+     "cell_fp": 11078,
+     "cell_fn": 8588
+    }
+   }
+  }
+ }
+}

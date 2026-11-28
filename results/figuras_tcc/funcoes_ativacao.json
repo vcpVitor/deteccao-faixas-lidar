@@ -1,0 +1,18 @@
+{
+  "figura": "funcoes_ativacao.pdf",
+  "data": "2026-11-14",
+  "funcoes": [
+    "ReLU",
+    "sigmoide"
+  ],
+  "intervalo_z": [
+    -4,
+    4
+  ],
+  "procedencia": {
+    "commit": "70561b9",
+    "arvore_suja": true,
+    "diff_sha256": "c6dd329e5e4b5a4a8f1cdad0bf30a4577eb022b5dbff3042b16a9b2309aa4988",
+    "codigo_sha256": "35176fefabc5596f68dbfe58d22daef622535d47d86fcfe5a0e9274897d76e61"
+  }
+}

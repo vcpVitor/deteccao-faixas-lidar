@@ -1,0 +1,98 @@
+{
+  "data": "2026-11-14",
+  "parametros": {
+    "total": 14325233,
+    "codificador": 11173376,
+    "decodificador": 3151857
+  },
+  "niveis": {
+    "entrada": {
+      "canais": 2,
+      "altura": 768,
+      "largura": 1024
+    },
+    "s1": {
+      "canais": 64,
+      "altura": 384,
+      "largura": 512
+    },
+    "s2": {
+      "canais": 64,
+      "altura": 192,
+      "largura": 256
+    },
+    "s3": {
+      "canais": 128,
+      "altura": 96,
+      "largura": 128
+    },
+    "s4": {
+      "canais": 256,
+      "altura": 48,
+      "largura": 64
+    },
+    "fundo": {
+      "canais": 512,
+      "altura": 24,
+      "largura": 32
+    },
+    "d4": {
+      "canais": 256,
+      "altura": 48,
+      "largura": 64
+    },
+    "d3": {
+      "canais": 128,
+      "altura": 96,
+      "largura": 128
+    },
+    "d2": {
+      "canais": 64,
+      "altura": 192,
+      "largura": 256
+    },
+    "d1": {
+      "canais": 32,
+      "altura": 384,
+      "largura": 512
+    },
+    "d0": {
+      "canais": 16,
+      "altura": 768,
+      "largura": 1024
+    },
+    "saida": {
+      "canais": 1,
+      "altura": 768,
+      "largura": 1024
+    }
+  },
+  "treino": {
+    "origem": "results/lanes/pc_lab_20261015/train_unet_r18_v1.json",
+    "epocas": 12,
+    "minutos_por_epoca": [
+      1.4708661595980326,
+      1.457197634379069,
+      1.4586592197418213,
+      1.4582188884417215,
+      1.458595057328542,
+      1.4572234431902567,
+      1.4579585035641989,
+      1.4567858497301738,
+      1.4592040101687114,
+      1.4570743838946025,
+      1.4566510597864786,
+      1.456961977481842
+    ],
+    "minutos_total": 17.50539618730545
+  },
+  "procedencia": {
+    "commit": "4a01629",
+    "arvore_suja": true,
+    "diff_sha256": "",
+    "nao_rastreados": [
+      "scripts/tcc_arquitetura_rede.py"
+    ],
+    "codigo_sha256": "92643f077b62ec7d2692f0bc7dafdb9fe8f28922197a967df1ba1b6f70ba236f"
+  }
+}

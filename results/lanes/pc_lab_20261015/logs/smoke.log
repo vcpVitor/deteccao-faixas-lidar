@@ -1,0 +1,4 @@
+treino: 120 quadros de 17 trajetos | validação: 30 quadros de 6 trajetos | cuda
+{"epoch": 1, "train_loss": 1.0594291895627976, "val": {"loss": 0.9246930321057637, "precision": 0.5657211065861536, "recall": 0.44743710779141443, "f1": 0.499674408508791}, "minutes": 0.05727608601252238}
+melhor F1 de validação 0.500 | pesos: /home/lab11/treino_faixas/data/models/lanes/smoke.pt | histórico: /home/lab11/treino_faixas/results/lanes/train_smoke.json
+inferência: {'shape': [768, 1024], 'runs': 50, 'ms_p50': 7.428097422234714, 'ms_p95': 7.938926620408893, 'peak_mem_mb': 679.1162109375, 'gpu': 'NVIDIA GeForce RTX 4080 SUPER'}

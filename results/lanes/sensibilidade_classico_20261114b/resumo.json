@@ -1,0 +1,221 @@
+{
+  "data": "2026-11-14",
+  "pastas": [
+    "results/lanes/sensibilidade_classico_20261027",
+    "results/lanes/sensibilidade_classico_20261114",
+    "results/lanes/sensibilidade_classico_20261114b"
+  ],
+  "entradas_sha256": "cc20704c8243ab74ccf780f7f85ed73a0ffd86001740580a6764d390124a217a",
+  "teste_usado": false,
+  "selecao": "maior IAM-F1 no treino entre todas as combinações; desempate pelo sucesso conjunto a 10 m; validação só do melhor",
+  "absoluta": {
+    "combinacoes_treino": 78,
+    "melhor_treino": {
+      "split": "train",
+      "config": {
+        "band_m": 2.0,
+        "k_mad": 0.0,
+        "t_min": 0.4,
+        "local_m": [
+          1.0,
+          2.0
+        ],
+        "c_min": 0.2,
+        "ratio_min": 0.0,
+        "min_band_cells": 30
+      },
+      "frames": 1322,
+      "iam_f1": 0.6367097531353055,
+      "cell_f1": 0.48293247088460617,
+      "sucesso_10m": 0.3844797178130511,
+      "segundos": 73.45078286299986,
+      "pasta": "results/lanes/sensibilidade_classico_20261114b"
+    },
+    "validacao": {
+      "split": "validation",
+      "config": {
+        "band_m": 2.0,
+        "k_mad": 0.0,
+        "t_min": 0.4,
+        "local_m": [
+          1.0,
+          2.0
+        ],
+        "c_min": 0.2,
+        "ratio_min": 0.0,
+        "min_band_cells": 30
+      },
+      "frames": 365,
+      "iam_f1": 0.5671318761303984,
+      "cell_f1": 0.4332899690706551,
+      "sucesso_10m": 0.2796352583586626,
+      "segundos": 18.77587144800009,
+      "pasta": "results/lanes/sensibilidade_classico_20261114b"
+    },
+    "vizinhos": {
+      "t_min": {
+        "valor": 0.4,
+        "testados_com_os_demais_fixos": [
+          0.4,
+          0.45
+        ],
+        "abaixo": null,
+        "acima": {
+          "valor": 0.45,
+          "iam_f1": 0.636177242702713
+        }
+      },
+      "k_mad": {
+        "valor": 0.0,
+        "testados_com_os_demais_fixos": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5,
+          2.0,
+          3.0
+        ],
+        "abaixo": null,
+        "acima": {
+          "valor": 0.25,
+          "iam_f1": 0.6362518179787656
+        }
+      },
+      "c_min": {
+        "valor": 0.2,
+        "testados_com_os_demais_fixos": [
+          0.2
+        ],
+        "abaixo": null,
+        "acima": null
+      }
+    },
+    "plato_c_fixo": {
+      "c_min": 0.2,
+      "pisos": [
+        0.3,
+        0.45
+      ],
+      "multiplicadores": [
+        0.0,
+        1.0
+      ],
+      "combinacoes": 15,
+      "iam_f1_min": 0.6322931107072075,
+      "iam_f1_max": 0.6367097531353055,
+      "amplitude": 0.004416642428098028
+    },
+    "contraste_piso040_mult05": {
+      "c015": 0.623154613800333,
+      "c020": 0.6359888618197689,
+      "c025": 0.5891065067773755
+    }
+  },
+  "razao": {
+    "combinacoes_treino": 34,
+    "melhor_treino": {
+      "split": "train",
+      "config": {
+        "band_m": 2.0,
+        "k_mad": 0.5,
+        "t_min": 0.05,
+        "local_m": [
+          1.0,
+          2.0
+        ],
+        "c_min": 0.0,
+        "ratio_min": 1.6,
+        "min_band_cells": 30
+      },
+      "frames": 1322,
+      "iam_f1": 0.6495845162620355,
+      "cell_f1": 0.4833109217704187,
+      "sucesso_10m": 0.3994708994708995,
+      "segundos": 60.21907602100009,
+      "pasta": "results/lanes/sensibilidade_classico_20261114b"
+    },
+    "validacao": {
+      "split": "validation",
+      "config": {
+        "band_m": 2.0,
+        "k_mad": 0.5,
+        "t_min": 0.05,
+        "local_m": [
+          1.0,
+          2.0
+        ],
+        "c_min": 0.0,
+        "ratio_min": 1.6,
+        "min_band_cells": 30
+      },
+      "frames": 365,
+      "iam_f1": 0.575573435690547,
+      "cell_f1": 0.41629199099880076,
+      "sucesso_10m": 0.3069908814589666,
+      "segundos": 13.513846551999904,
+      "pasta": "results/lanes/sensibilidade_classico_20261114b"
+    },
+    "vizinhos": {
+      "k_mad": {
+        "valor": 0.5,
+        "testados_com_os_demais_fixos": [
+          0.5
+        ],
+        "abaixo": null,
+        "acima": null
+      },
+      "ratio_min": {
+        "valor": 1.6,
+        "testados_com_os_demais_fixos": [
+          1.1,
+          1.2,
+          1.3,
+          1.4,
+          1.5,
+          1.6,
+          1.7,
+          1.8,
+          2.0,
+          2.5,
+          3.0
+        ],
+        "abaixo": {
+          "valor": 1.5,
+          "iam_f1": 0.6304732186285363
+        },
+        "acima": {
+          "valor": 1.7,
+          "iam_f1": 0.6408162154479781
+        }
+      }
+    },
+    "plato_razao_17": {
+      "multiplicadores": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "iam_f1": [
+        0.6400733085346599,
+        0.6404979086498244,
+        0.6408162154479781,
+        0.6379739737266138
+      ],
+      "iam_f1_min": 0.6379739737266138,
+      "iam_f1_max": 0.6408162154479781,
+      "amplitude": 0.0028422417213642692
+    }
+  },
+  "procedencia": {
+    "commit": "0916e41",
+    "arvore_suja": true,
+    "diff_sha256": "",
+    "nao_rastreados": [
+      "scripts/tcc_sensibilidade_resumo.py"
+    ],
+    "codigo_sha256": "ae1a3e03538625f00ccbd850a4dafd4068ce04505051898e56c8844ec1d6b915"
+  }
+}

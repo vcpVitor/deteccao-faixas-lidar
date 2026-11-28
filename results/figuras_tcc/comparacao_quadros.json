@@ -1,0 +1,189 @@
+{
+  "figura": "comparacao_quadros.pdf",
+  "data": "2026-11-23",
+  "extensao_m": 8.0,
+  "recorte_m": {
+    "frente": [
+      0.0,
+      22.0
+    ],
+    "lateral": 6.5
+  },
+  "seco": {
+    "trajeto": "Veh01_20230208_105703_008",
+    "quadro": 320,
+    "selecao": {
+      "trajeto": "Veh01_20230208_105703_008",
+      "quadro": 320,
+      "n": 60,
+      "media_iam_f1": 0.7030152298161543,
+      "mediana": 0.6908087113971941,
+      "quadros_indefinidos_excluidos": 0
+    },
+    "conferencia": {
+      "absoluto": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_absoluto_ext8m",
+      "razao": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_razao_ext8m",
+      "rede": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/rede_ext8m"
+    },
+    "fontes_sha256": {
+      "data/public/pandar128/test/Veh01_20230208_105703_008/Veh01_20230208_105703_008_segmentation_inputs/Veh01_20230208_105703_008_320.npy": "f4af7514d8fa3709f28ff1fb28e735250ea996ea0e5ae1e1bb82830591c18cdf",
+      "data/public/pandar128/test/Veh01_20230208_105703_008/Veh01_20230208_105703_008_segmentation_targets/Veh01_20230208_105703_008_320.npy": "cb79435eb12a8bb40b2143c2c92e9df61485f6e1730154ec264b117152087df4",
+      "data/models/lanes/unet_r18_v1.pt": "2685cf04bab0caefe54c75561a4e9c1f3bf3ce81b5fdd78d267fd7f3c16c3445"
+    },
+    "pintura_anotada": 829,
+    "absoluto": {
+      "tp_fp_fn": [
+        643,
+        382,
+        186
+      ],
+      "corredor": "both",
+      "erro_centro_10m": 0.15336894342163188,
+      "limites_observados_x_m": {
+        "esquerdo": [
+          15.7,
+          20.82
+        ],
+        "direito": [
+          15.82,
+          21.02
+        ]
+      }
+    },
+    "rede": {
+      "tp_fp_fn": [
+        678,
+        91,
+        151
+      ],
+      "corredor": "both",
+      "erro_centro_10m": 0.14783285607376662,
+      "limites_observados_x_m": {
+        "esquerdo": [
+          15.7,
+          20.82
+        ],
+        "direito": [
+          15.82,
+          21.02
+        ]
+      }
+    }
+  },
+  "chuva": {
+    "trajeto": "Veh01_20231019_114352_021",
+    "quadro": 420,
+    "selecao": {
+      "trajeto": "Veh01_20231019_114352_021",
+      "quadro": 420,
+      "n": 61,
+      "media_iam_f1": 0.3771746694502436,
+      "mediana": 0.3771746694502436,
+      "quadros_indefinidos_excluidos": 0
+    },
+    "conferencia": {
+      "absoluto": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_absoluto_ext8m",
+      "razao": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_razao_ext8m",
+      "rede": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/rede_ext8m"
+    },
+    "fontes_sha256": {
+      "data/public/pandar128/test/Veh01_20231019_114352_021/Veh01_20231019_114352_021_segmentation_inputs/Veh01_20231019_114352_021_420.npy": "ef117f2badec4a1557ac87faede2346a6c71e52edcd39e7383c475ca921957e1",
+      "data/public/pandar128/test/Veh01_20231019_114352_021/Veh01_20231019_114352_021_segmentation_targets/Veh01_20231019_114352_021_420.npy": "3ea2a0d67dd1094af624ad4f863b297e1234b4ca2454c384e1bf1e0231bbf933",
+      "data/models/lanes/unet_r18_v1.pt": "2685cf04bab0caefe54c75561a4e9c1f3bf3ce81b5fdd78d267fd7f3c16c3445"
+    },
+    "pintura_anotada": 980,
+    "absoluto": {
+      "tp_fp_fn": [
+        0,
+        6,
+        980
+      ],
+      "corredor": "none",
+      "erro_centro_10m": null,
+      "limites_observados_x_m": {
+        "esquerdo": null,
+        "direito": null
+      }
+    },
+    "rede": {
+      "tp_fp_fn": [
+        732,
+        95,
+        248
+      ],
+      "corredor": "none",
+      "erro_centro_10m": null,
+      "limites_observados_x_m": {
+        "esquerdo": null,
+        "direito": null
+      }
+    }
+  },
+  "urbano": {
+    "trajeto": "Veh01_20231110_131951_005",
+    "quadro": 940,
+    "selecao": {
+      "trajeto": "Veh01_20231110_131951_005",
+      "quadro": 940,
+      "n": 60,
+      "media_iam_f1": 0.5915557273509797,
+      "mediana": 0.5911388224774982,
+      "quadros_indefinidos_excluidos": 0
+    },
+    "conferencia": {
+      "absoluto": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_absoluto_ext8m",
+      "razao": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/classico_razao_ext8m",
+      "rede": "TP/FP/FN e erro do centro a 10 m idênticos a results/lanes/estudo1_final/rede_ext8m"
+    },
+    "fontes_sha256": {
+      "data/public/pandar128/test/Veh01_20231110_131951_005/Veh01_20231110_131951_005_segmentation_inputs/Veh01_20231110_131951_005_940.npy": "1371d4a5ca644e8ebf2f842f0fc4c6b2465e5d71d485b66be2165d167287f2ee",
+      "data/public/pandar128/test/Veh01_20231110_131951_005/Veh01_20231110_131951_005_segmentation_targets/Veh01_20231110_131951_005_940.npy": "c7d5b7bcbeabc28f57d876df8b29e5ba73eeb8f7712daf730006dc63bb258ec0",
+      "data/models/lanes/unet_r18_v1.pt": "2685cf04bab0caefe54c75561a4e9c1f3bf3ce81b5fdd78d267fd7f3c16c3445"
+    },
+    "pintura_anotada": 508,
+    "absoluto": {
+      "tp_fp_fn": [
+        400,
+        510,
+        108
+      ],
+      "corredor": "both",
+      "erro_centro_10m": 0.10075285161981196,
+      "limites_observados_x_m": {
+        "esquerdo": [
+          4.74,
+          23.62
+        ],
+        "direito": [
+          11.14,
+          28.98
+        ]
+      }
+    },
+    "rede": {
+      "tp_fp_fn": [
+        394,
+        166,
+        114
+      ],
+      "corredor": "both",
+      "erro_centro_10m": 0.12662138660845645,
+      "limites_observados_x_m": {
+        "esquerdo": [
+          4.74,
+          23.62
+        ],
+        "direito": [
+          11.18,
+          28.98
+        ]
+      }
+    }
+  },
+  "procedencia": {
+    "commit": "5971a96",
+    "arvore_suja": true,
+    "diff_sha256": "885525640b902c7eb71f77326ae118cef3815b19800beb516da0293a7735edf7",
+    "codigo_sha256": "cc762bcf70068676159a9deab4478800a3d847da7b8b2f764656d876060d19f0"
+  }
+}

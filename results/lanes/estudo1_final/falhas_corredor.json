@@ -1,0 +1,228 @@
+{
+ "descricao": "Decomposição das falhas do corredor no teste do estudo 1 e sucesso conjunto por estação.",
+ "fonte": "results/lanes/estudo1_final/<execucao>/summary.json",
+ "execucoes": {
+  "classico_absoluto": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 59,
+    "sem_centro": 229,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.20205479452054795
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 134,
+    "sem_centro": 185,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.4148606811145511
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 184,
+    "sem_centro": 121,
+    "centro_com_erro": 6,
+    "sucesso_conjunto": 0.5916398713826366
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 196,
+    "sem_centro": 101,
+    "centro_com_erro": 5,
+    "sucesso_conjunto": 0.6490066225165563
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 59,
+    "sem_centro": 212,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.21454545454545454
+   }
+  },
+  "classico_razao": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 74,
+    "sem_centro": 215,
+    "centro_com_erro": 3,
+    "sucesso_conjunto": 0.2534246575342466
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 140,
+    "sem_centro": 179,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.43343653250773995
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 190,
+    "sem_centro": 114,
+    "centro_com_erro": 7,
+    "sucesso_conjunto": 0.6109324758842444
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 216,
+    "sem_centro": 79,
+    "centro_com_erro": 7,
+    "sucesso_conjunto": 0.7152317880794702
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 74,
+    "sem_centro": 197,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.2690909090909091
+   }
+  },
+  "rede": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 73,
+    "sem_centro": 217,
+    "centro_com_erro": 2,
+    "sucesso_conjunto": 0.25
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 164,
+    "sem_centro": 156,
+    "centro_com_erro": 3,
+    "sucesso_conjunto": 0.5077399380804953
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 215,
+    "sem_centro": 91,
+    "centro_com_erro": 5,
+    "sucesso_conjunto": 0.6913183279742765
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 231,
+    "sem_centro": 65,
+    "centro_com_erro": 6,
+    "sucesso_conjunto": 0.7649006622516556
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 72,
+    "sem_centro": 200,
+    "centro_com_erro": 3,
+    "sucesso_conjunto": 0.26181818181818184
+   }
+  },
+  "classico_absoluto_ext8m": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 157,
+    "sem_centro": 127,
+    "centro_com_erro": 8,
+    "sucesso_conjunto": 0.5376712328767124
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 233,
+    "sem_centro": 78,
+    "centro_com_erro": 12,
+    "sucesso_conjunto": 0.7213622291021672
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 238,
+    "sem_centro": 61,
+    "centro_com_erro": 12,
+    "sucesso_conjunto": 0.7652733118971061
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 238,
+    "sem_centro": 55,
+    "centro_com_erro": 9,
+    "sucesso_conjunto": 0.7880794701986755
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 163,
+    "sem_centro": 104,
+    "centro_com_erro": 8,
+    "sucesso_conjunto": 0.5927272727272728
+   }
+  },
+  "classico_razao_ext8m": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 180,
+    "sem_centro": 108,
+    "centro_com_erro": 4,
+    "sucesso_conjunto": 0.6164383561643836
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 259,
+    "sem_centro": 52,
+    "centro_com_erro": 12,
+    "sucesso_conjunto": 0.8018575851393189
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 254,
+    "sem_centro": 44,
+    "centro_com_erro": 13,
+    "sucesso_conjunto": 0.8167202572347267
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 247,
+    "sem_centro": 43,
+    "centro_com_erro": 12,
+    "sucesso_conjunto": 0.8178807947019867
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 180,
+    "sem_centro": 84,
+    "centro_com_erro": 11,
+    "sucesso_conjunto": 0.6545454545454545
+   }
+  },
+  "rede_ext8m": {
+   "5m": {
+    "quadros_anotados": 292,
+    "acerto": 196,
+    "sem_centro": 90,
+    "centro_com_erro": 6,
+    "sucesso_conjunto": 0.6712328767123288
+   },
+   "10m": {
+    "quadros_anotados": 323,
+    "acerto": 285,
+    "sem_centro": 28,
+    "centro_com_erro": 10,
+    "sucesso_conjunto": 0.8823529411764706
+   },
+   "15m": {
+    "quadros_anotados": 311,
+    "acerto": 277,
+    "sem_centro": 23,
+    "centro_com_erro": 11,
+    "sucesso_conjunto": 0.8906752411575563
+   },
+   "20m": {
+    "quadros_anotados": 302,
+    "acerto": 269,
+    "sem_centro": 23,
+    "centro_com_erro": 10,
+    "sucesso_conjunto": 0.890728476821192
+   },
+   "30m": {
+    "quadros_anotados": 275,
+    "acerto": 189,
+    "sem_centro": 77,
+    "centro_com_erro": 9,
+    "sucesso_conjunto": 0.6872727272727273
+   }
+  }
+ }
+}

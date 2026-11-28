@@ -1,0 +1,49 @@
+# Ambiente e builds
+.venv/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Terceiros (recriados por scripts/fetch_vendor_files.sh): manuais com direitos da Hesai, SDK, drivers
+third_party/
+
+# Dados: capturas e amostras podem ter centenas de MB (dual return ≈ 33 MB/s)
+data/
+*.pcap
+*.pcapng
+*.db3
+*.mcap
+
+# Pesos e artefatos de inferência (registrar nome/versão/SHA-256, não o binário)
+*.pt
+*.onnx
+*.engine
+runs/
+
+# Resultados grandes gerados pelos exemplos (os JSON/CSV/PNG pequenos de evidência ficam versionados)
+results/examples/**/*.pcd
+results/examples/**/*.ply
+results/examples/**/*.npz
+results/lanes/**/*.npz
+results/hardware/*.pcd
+results/hardware/*.ply
+
+# ZED: gravações SVO/SVO2 e exportações numéricas (centenas de MB; ficam em data/ ou datasets/)
+*.svo
+*.svo2
+datasets/
+results/**/*.npy
+
+# ROS 2: workspace colcon e configurações geradas com caminhos absolutos desta máquina
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+results/ros2_config_*.yaml
+
+# Caches de ferramentas
+.ruff_cache/
+.mypy_cache/
+results/examples/**/*.mp4
+data/
+third_party/

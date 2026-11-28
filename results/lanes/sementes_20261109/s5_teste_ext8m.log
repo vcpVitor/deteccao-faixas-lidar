@@ -1,0 +1,14 @@
+363 quadros com retorno de 366 (test_ext8m, 1 a cada 1)
+células: P=0.821 R=0.800 F1=0.810 | IAM: P=0.938 R=0.670 F1=0.781
+  5m: limites disp. 0.71/0.72 acerto 0.71/0.71 | centro disp. 0.71 sucesso conjunto 0.70 erro p50/p95 0.030/0.101 m
+  10m: limites disp. 0.95/0.92 acerto 0.93/0.91 | centro disp. 0.93 sucesso conjunto 0.90 erro p50/p95 0.033/0.114 m
+  15m: limites disp. 0.96/0.94 acerto 0.94/0.92 | centro disp. 0.95 sucesso conjunto 0.92 erro p50/p95 0.028/0.115 m
+  20m: limites disp. 0.94/0.93 acerto 0.93/0.90 | centro disp. 0.93 sucesso conjunto 0.90 erro p50/p95 0.027/0.121 m
+  30m: limites disp. 0.74/0.77 acerto 0.71/0.76 | centro disp. 0.67 sucesso conjunto 0.64 erro p50/p95 0.032/0.118 m
+  Veh01_20230208_105703_008: IAM-F1=0.781 células F1=0.864 sucesso 10 m=0.9666666666666667 (60 quadros)
+  Veh01_20230208_105703_012: IAM-F1=0.802 células F1=0.764 sucesso 10 m=0.95 (61 quadros)
+  Veh01_20230208_105703_016: IAM-F1=0.837 células F1=0.837 sucesso 10 m=0.9833333333333333 (60 quadros)
+  Veh01_20230307_160641_111: IAM-F1=0.829 células F1=0.861 sucesso 10 m=0.9491525423728814 (61 quadros)
+  Veh01_20231019_114352_021: IAM-F1=0.724 células F1=0.765 sucesso 10 m=0.6764705882352942 (61 quadros)
+  Veh01_20231110_131951_005: IAM-F1=0.676 células F1=0.736 sucesso 10 m=0.78 (60 quadros)
+tempo p50: máscara 38.3 ms, geometria 23.0 ms | saída: results/lanes/sementes_20261109/s5_teste_ext8m

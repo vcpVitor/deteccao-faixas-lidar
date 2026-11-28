@@ -1,0 +1,15 @@
+{
+  "ot128/__init__.py": "849c65faaf7d61da50351a4f7bce1499f4bf479bfe3a3f4fa3d3ca66b1d7f052",
+  "ot128/lanes/__init__.py": "934fe2ead4f05f2466f272e11cd77bc51d43ff4c222f9ad39f15115597b2c470",
+  "ot128/lanes/bev.py": "edf44c2d22f104af68ad5e0cf2bda10372a8984ce67d0f2ed4203985f8fee6e9",
+  "ot128/lanes/classic.py": "f4fa5d8ef2b8b99d95c89c3a3917b98bc37e42ac95473b78a1dd9008c3a46c6c",
+  "ot128/lanes/geometry.py": "c27565162c007fff4a30a961d2991bd45a40e0e40903c5f8c50654bb9c4db97f",
+  "ot128/lanes/metrics.py": "89d84ffd364e78c3cf37cbb1c06cc9a03a83c96b1654c31c5e16ee782f926bc5",
+  "ot128/lanes/net.py": "7905c0796574e6a842107bb070fd687962ca6bcfb8e4de9b8a2193513b9a266d",
+  "ot128/lanes/pandar128.py": "1e262a5a463614af4bc54dd967f33635acc0480a4f1bccdbc441495391344093",
+  "ot128/lanes/bench.py": "7835a23dd287dde771a8baeefed6cbce309083e199cf6cd3d27a1fe4055b73d2",
+  "scripts/pandar128_fetch.py": "83427e84da1bb35aead35d560571a2e6850e23188ec7a0b535c2ab82022daff0",
+  "scripts/lane_train.py": "98698c38c1fca1dabdc8e1352c7d2445a2a817b7e307f61bee7fd3c120e377f6",
+  "scripts/lane_eval_pandar128.py": "4d2e574e65110bfce1a9bdf7bc929d5da40cf8b1c9cd7aa44385531c94584f4a",
+  "docs/treino-faixas-pc-lab.md": "e57054cca4780ae46c9eeddb0ef96a47a724c270017c572296c650e142d463c8"
+}

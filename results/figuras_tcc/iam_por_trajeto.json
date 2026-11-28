@@ -1,0 +1,75 @@
+{
+  "figura": "iam_por_trajeto.pdf",
+  "data": "2026-11-14",
+  "origem": "results/figuras_tcc/resumo_analitico.json",
+  "por_trajeto": {
+    "Veh01_20230208_105703_008": {
+      "quadros": 60,
+      "iam_f1": {
+        "classico_absoluto": 0.6198573408606876,
+        "classico_razao": 0.6378762092439987,
+        "rede": 0.7924057471412217
+      }
+    },
+    "Veh01_20230208_105703_012": {
+      "quadros": 61,
+      "iam_f1": {
+        "classico_absoluto": 0.7729502222630781,
+        "classico_razao": 0.7246155638397018,
+        "rede": 0.8126884652699479
+      }
+    },
+    "Veh01_20230208_105703_016": {
+      "quadros": 60,
+      "iam_f1": {
+        "classico_absoluto": 0.8068784134529612,
+        "classico_razao": 0.6866826664054464,
+        "rede": 0.8409907536051358
+      }
+    },
+    "Veh01_20230307_160641_111": {
+      "quadros": 61,
+      "iam_f1": {
+        "classico_absoluto": 0.738357373135017,
+        "classico_razao": 0.6825087961142823,
+        "rede": 0.8400422733677783
+      }
+    },
+    "Veh01_20231019_114352_021": {
+      "quadros": 61,
+      "iam_f1": {
+        "classico_absoluto": 0.0,
+        "classico_razao": 0.3692566690247418,
+        "rede": 0.7248170682053489
+      }
+    },
+    "Veh01_20231110_131951_005": {
+      "quadros": 60,
+      "iam_f1": {
+        "classico_absoluto": 0.5585578197821423,
+        "classico_razao": 0.5275706483020659,
+        "rede": 0.6839174806424253
+      }
+    }
+  },
+  "publicado": {
+    "url": "https://arxiv.org/html/2511.07084v1",
+    "tabela": 3,
+    "iam_f1": {
+      "Veh01_20230208_105703_008": 0.9136,
+      "Veh01_20230208_105703_012": 0.9093,
+      "Veh01_20230208_105703_016": 0.9263,
+      "Veh01_20230307_160641_111": 0.9093,
+      "Veh01_20231019_114352_021": 0.8384,
+      "Veh01_20231110_131951_005": 0.5945
+    },
+    "media_publicada": 0.8486
+  },
+  "limite": "painéis separados: amostragem, treino e implementação de IAM-F1 distintos; não é ranking direto",
+  "procedencia": {
+    "commit": "9d38dc9",
+    "arvore_suja": true,
+    "diff_sha256": "650b1d8d5c0e065a998db92cbd4063e46a1d911e5570dac96306b2d32fe26402",
+    "codigo_sha256": "8f81eb987e65c7ad4204c849233c6bec66b6fd30166b8558abb576c5cfed2077"
+  }
+}

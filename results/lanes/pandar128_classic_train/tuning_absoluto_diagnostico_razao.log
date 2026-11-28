@@ -1,0 +1,2 @@
+1322 quadros com retorno de 1330 (train, 1 a cada 3)
+{"config": {"t_min": 0.45, "k_mad": 2.0, "c_min": 0.2, "ratio_min": 1.4}, "iam_f1": 0.6063115875904255, "cell_f1": 0.48015230859857166, "center_sucesso@10m": 0.328042328042328}

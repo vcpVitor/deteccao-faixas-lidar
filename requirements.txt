@@ -1,0 +1,15 @@
+# Ambiente Python do workspace OT128 (Python 3.10, testado em 13/10/2026 no Ubuntu 22.04/WSL2).
+# Instalar com: scripts/setup_python_env.sh  (usa uv; ou: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt)
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+open3d==0.20.0
+matplotlib==3.10.9
+rosbags
+psutil==7.2.2
+pyyaml==6.0.3
+pymupdf==1.28.2
+pytest
+# ferramentas de build sem sudo (SDK C++ da Hesai)
+cmake==4.4.4
+ninja
